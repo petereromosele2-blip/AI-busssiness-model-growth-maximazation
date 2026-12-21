@@ -1,0 +1,146 @@
+[
+  {
+    "id": "gf-1",
+    "section": "Growth Factors",
+    "question": "Which growth factor directly improves the accuracy and trustworthiness of every AI model and report a business uses?",
+    "options": [
+      "Data Quality & Readiness",
+      "Process Automation speed alone",
+      "Expanding headcount every quarter",
+      "Running unreviewed dashboards"
+    ],
+    "explanation": "Clean, complete, and timely data is the foundation of reliable AI outputs. Poor source data spreads errors faster when automated. In the 2025–2026 dataset, Finance logged the highest training hours (9.9 hrs/employee) yet still held the lowest data quality score (75.5)."
+  },
+  {
+    "id": "gf-2",
+    "section": "Growth Factors",
+    "question": "In the 2025–2026 benchmark dataset, which department reached the highest overall growth index (82.2) alongside 61.6% automation and 9.7% annualised growth?",
+    "options": [
+      "Data and AI",
+      "Warehouse",
+      "Sales",
+      "Operations"
+    ],
+    "explanation": "Data and AI balanced high automation (61.6%), strong data quality (94.6), sustained training (9.7 hrs/employee), and high staff engagement (81.7) to reach an 82.2 growth index by December 2026."
+  },
+  {
+    "id": "gf-3",
+    "section": "Growth Factors",
+    "question": "Why did the Warehouse department finish December 2026 in Amber status even though its automation rate rose from 18.2% to 49.5%?",
+    "options": [
+      "Staff engagement fell sharply and AI training stayed low at 3.8 hours per employee",
+      "Monthly revenue declined compared to January 2025",
+      "Management held zero monthly review meetings",
+      "Its data quality score dropped below 60"
+    ],
+    "explanation": "Warehouse automated quickly without matching training and engagement support, so staff engagement fell from 62.0 to 48.8. Balanced adoption requires people readiness alongside automation."
+  },
+  {
+    "id": "gf-4",
+    "section": "Growth Factors",
+    "question": "What does a status badge of Amber (#F59E0B) always mean when paired with its label on the Growth Factors page?",
+    "options": [
+      "Needs attention: progressing, but below full target and requiring focused coaching or tuning",
+      "Strong: consistently exceeding target and ready to scale across teams",
+      "Not started: baseline work has not begun yet",
+      "Information: a neutral note or link with no performance rating"
+    ],
+    "explanation": "Amber always pairs with the printed label 'Needs attention'. It highlights areas that are moving in the right direction but still need targeted intervention before they reach Green (Strong)."
+  },
+  {
+    "id": "er-1",
+    "section": "Employee Roles",
+    "question": "Which daily action is most important for Frontline & Customer Service teams using AI response tools?",
+    "options": [
+      "Review and verify AI-drafted replies for accuracy, tone, and policy fit before sending to customers",
+      "Send every AI draft immediately without reading it to maximize speed",
+      "Disable customer feedback tracking during busy shifts",
+      "Store customer complaints only in private personal notes"
+    ],
+    "explanation": "Frontline teams protect customer satisfaction by checking AI drafts before sending. In the dataset, Customer Service raised both engagement (61.7 to 81.8) and customer satisfaction (77.4 to 84.1) through careful human-in-the-loop use."
+  },
+  {
+    "id": "er-2",
+    "section": "Employee Roles",
+    "question": "What is the primary responsibility of Finance & Compliance Analysts in an AI-enabled growth model?",
+    "options": [
+      "Reconcile AI-assisted forecasts against actual ledgers and validate audit trails and compliance rules",
+      "Approve any automated purchase order without exception checks",
+      "Avoid documenting data anomalies found during month-end close",
+      "Replace all internal controls with generative summaries"
+    ],
+    "explanation": "Finance teams ensure growth stays accurate and compliant by reconciling automated outputs with source ledgers, flagging anomalies at source, and tracking real ROI."
+  },
+  {
+    "id": "er-3",
+    "section": "Employee Roles",
+    "question": "Why should every employee follow the daily habit of logging data errors and missing fields at source?",
+    "options": [
+      "Fixing bad inputs early stops flawed outputs from multiplying across downstream AI workflows",
+      "It removes the need for management review meetings",
+      "It slows down competitors from accessing public websites",
+      "It guarantees 100% automation without staff training"
+    ],
+    "explanation": "Catching incomplete or inaccurate records when they are created keeps reports, forecasts, and automated decisions trustworthy for every team that relies on that data."
+  },
+  {
+    "id": "er-4",
+    "section": "Employee Roles",
+    "question": "How do Data & AI Specialists best support Operations, Sales, and Warehouse groups every week?",
+    "options": [
+      "Co-design simple, reliable tools with frontline staff, monitor drift, and translate feedback into fixes",
+      "Deploy new automation silently without briefing the teams who use it",
+      "Focus strictly on abstract models unrelated to customer or KPI targets",
+      "Restrict prompt libraries so other departments cannot reuse working templates"
+    ],
+    "explanation": "Specialists create the greatest business impact when they partner directly with frontline groups, explain how tools work in plain language, and iterate on real operational feedback."
+  },
+  {
+    "id": "ma-1",
+    "section": "Management Actions",
+    "question": "In the 2025–2026 dataset, how did department performance compare in months where a management review WAS held versus months where it was NOT?",
+    "options": [
+      "Average annualised growth more than doubled (5.36% vs 2.65%) and KPI attainment was higher (57.33% vs 48.11%)",
+      "Growth stayed identical in both cases because reviews only review past data",
+      "Months without reviews outperformed months with reviews by 3 percentage points",
+      "Management reviews reduced customer satisfaction in every department"
+    ],
+    "explanation": "Across the 88 department-months with a review held, average annualised growth reached 5.36% (KPI 57.33%), compared with 2.65% growth (KPI 48.11%) in the 56 months without a review."
+  },
+  {
+    "id": "ma-2",
+    "section": "Management Actions",
+    "question": "What is the correct order of the six connected steps in the AI growth cycle?",
+    "options": [
+      "Set goal, Train, Run, Measure, Review, Adjust",
+      "Run, Adjust, Set goal, Measure, Train, Review",
+      "Measure, Set goal, Run, Review, Adjust, Train",
+      "Train, Review, Adjust, Run, Set goal, Measure"
+    ],
+    "explanation": "The growth cycle runs sequentially: Set goal → Train → Run → Measure → Review → Adjust, and then feeds insights right back into the next Set goal step."
+  },
+  {
+    "id": "ma-3",
+    "section": "Management Actions",
+    "question": "What is the clearest sign that management's funding of role-based AI training is actually working?",
+    "options": [
+      "Training hours rise alongside measurable improvements in KPI targets met and confident daily adoption",
+      "Staff attend a single generic slideshow once a year with no follow-up",
+      "Automation rates rise while staff engagement drops each quarter",
+      "Teams stop asking questions about how to verify AI outputs"
+    ],
+    "explanation": "Effective training translates into real workplace confidence, fewer rework errors, and rising KPI attainment rather than just attendance counts."
+  },
+  {
+    "id": "ma-4",
+    "section": "Management Actions",
+    "question": "Why should management never rely on colour alone when displaying performance statuses on team boards?",
+    "options": [
+      "Always printing the status word beside the colour ensures clarity for colour-blind users and prevents misinterpretation",
+      "Colours cannot be displayed on modern desktop or mobile browsers",
+      "Text labels automatically replace the need to track monthly KPIs",
+      "Hex codes are required inside every executive email subject line"
+    ],
+    "explanation": "Pairing every colour indicator with its explicit status word (Strong, Needs attention, Weak, Information, Not started) meets accessibility standards and keeps status reviews unmistakable for everyone."
+  }
+]

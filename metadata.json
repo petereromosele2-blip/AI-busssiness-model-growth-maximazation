@@ -1,0 +1,6 @@
+{
+  "name": "AI Business Model Growth Maximization",
+  "description": "An accessible, static single-page guide covering AI growth factors, employee roles, management actions, status colour key, and an interactive quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
